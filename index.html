@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#123734">
+  <meta name="description" content="CUI Connect — an independent, browser-based campus community prototype for students.">
+  <title>CUI Connect | Campus Hub</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="CUI Connect home"><span class="brandmark">C<span>+</span></span><span>CUI <b>Connect</b><small>Campus community</small></span></a>
+      <div class="campus"><span class="campus-dot"></span><div>Abbottabad Campus<small>Student hub · Demo</small></div></div>
+      <nav id="nav" aria-label="Main navigation">
+        <span class="nav-label">WORKSPACE</span>
+        <a href="#dashboard" data-page="dashboard"><span class="nav-icon" aria-hidden="true">⌂</span> Overview</a>
+        <a href="#announcements" data-page="announcements"><span class="nav-icon" aria-hidden="true">▤</span> Announcements</a>
+        <a href="#events" data-page="events"><span class="nav-icon" aria-hidden="true">▦</span> Campus events</a>
+        <a href="#clubs" data-page="clubs"><span class="nav-icon" aria-hidden="true">◈</span> Clubs & societies</a>
+        <a href="#lost" data-page="lost"><span class="nav-icon" aria-hidden="true">⌕</span> Lost & found</a>
+        <a href="#resources" data-page="resources"><span class="nav-icon" aria-hidden="true">▱</span> Study resources</a>
+        <span class="nav-label second">PERSONAL</span>
+        <a href="#saved" data-page="saved"><span class="nav-icon" aria-hidden="true">☆</span> Saved items</a>
+      </nav>
+      <div class="sidebar-end"><span class="avatar">ST</span><div><b>Student demo</b><small>Local workspace</small></div></div>
+      <p class="side-note">Independent portfolio prototype.<br>Not an official CUI service.</p>
+    </aside>
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="top-left"><button id="menuBtn" class="icon-button mobile-menu" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">☰</button><span class="breadcrumb">Campus hub <span>/</span> <strong id="crumb">Overview</strong></span></div>
+        <div class="top-actions">
+          <label class="search"><span aria-hidden="true">⌕</span><input id="globalSearch" type="search" placeholder="Search campus…" aria-label="Search campus" autocomplete="off"><kbd>/</kbd></label>
+          <button class="primary compact" id="newPost"><span aria-hidden="true">＋</span> <span>New post</span></button>
+        </div>
+      </header>
+      <main id="main" tabindex="-1"></main>
+      <footer class="footer"><span>CUI Connect</span><span>Independent demo · Sample data · Stored on this device</span></footer>
+    </div>
+  </div>
+  <div id="overlay" class="overlay" hidden></div>
+  <dialog id="dialog" aria-labelledby="dialogTitle">
+    <div class="dialog-head"><div><p class="eyebrow" id="dialogKicker">CUI CONNECT</p><h2 id="dialogTitle"></h2></div><button class="icon-button close" aria-label="Close dialog" data-action="close-dialog">×</button></div>
+    <div id="dialogBody"></div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite" class="toast" hidden></div>
+</body>
+</html>
